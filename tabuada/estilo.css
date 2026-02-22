@@ -1,0 +1,68 @@
+body{
+    background-color: rgb(102, 187, 123);
+    font: normal 15pt "Arial";
+}
+
+header{
+}
+
+section{
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.439);
+    align-items: center;
+    text-align: center;
+}
+
+footer{
+    font-style: italic ;
+    
+
+}
+
+footer , header{
+    color: white;
+    text-align: center;
+}
+
+section .tabuada{
+    align-items: center;
+    background-color: #66bb7b;
+    color: white;
+    text-align: center;
+
+}
+section #numero{
+    background-color: #66bb7b;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    width: 60px;
+    height: 20px;
+    color: white;
+}
+
+section #gerar{
+    background-color: #59afff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+section #quant{
+    background-color: #66bb7b;
+    border-radius: 20px;
+    width: 50px;
+    height: 20px;
+    border: none;
+    color: white;
+    text-align: center;
+
+}
+
+section h3{
+    text-align: center;
+}
